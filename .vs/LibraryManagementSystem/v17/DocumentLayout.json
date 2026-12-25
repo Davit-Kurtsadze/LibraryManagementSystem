@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\dato\\desktop\\wcf, web api\\classwork_3\\librarymanagementsystem\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B7EF4AC-2C13-4A05-A56E-31F14F8FA3B5}|Library.Application\\Library.Application.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B7EF4AC-2C13-4A05-A56E-31F14F8FA3B5}|Library.Application\\Library.Application.csproj|solutionrelative:library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\librarymanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\librarymanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\librarymanagementsystem\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\librarymanagementsystem\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C05DDDEC-C483-4510-A8C9-DC4629B7D0FA}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B7EF4AC-2C13-4A05-A56E-31F14F8FA3B5}|Library.Application\\Library.Application.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\library.application\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B7EF4AC-2C13-4A05-A56E-31F14F8FA3B5}|Library.Application\\Library.Application.csproj|solutionrelative:library.application\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 226,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:40:24.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form2.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Form2.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form2.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:25:55.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form2.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Form2.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:13:22.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form1.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Form1.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAvwFcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T13:32:59.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\ClassWork_3\\LibraryManagementSystem\\LibraryManagementSystem\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:07:51.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\Library.Application\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "Library.Application\\Services\\LoanService.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\Library.Application\\Services\\LoanService.cs",
+              "RelativeToolTip": "Library.Application\\Services\\LoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:13:34.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\Library.Application\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "Library.Application\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\ClassWork_3\\LibraryManagementSystem\\Library.Application\\Services\\BookService.cs",
+              "RelativeToolTip": "Library.Application\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:26:04.423Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

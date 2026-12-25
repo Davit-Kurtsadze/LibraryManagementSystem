@@ -1,0 +1,16 @@
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe.config
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.pdb
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\Library.Application.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\Library.Domain.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\Library.Application.pdb
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\Library.Domain.pdb
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Form1.resources
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Form2.resources
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Properties.Resources.resources
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.GenerateResource.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryM.4D120AE7.Up2Date
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.pdb

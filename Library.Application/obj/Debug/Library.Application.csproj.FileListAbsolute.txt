@@ -1,0 +1,9 @@
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\bin\Debug\Library.Application.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\bin\Debug\Library.Application.pdb
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\bin\Debug\Library.Domain.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\bin\Debug\Library.Domain.pdb
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\obj\Debug\Library.Application.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\obj\Debug\Library.Application.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\obj\Debug\Library..D137A66B.Up2Date
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\obj\Debug\Library.Application.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Application\obj\Debug\Library.Application.pdb

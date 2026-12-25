@@ -1,0 +1,6 @@
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Domain\bin\Debug\Library.Domain.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Domain\bin\Debug\Library.Domain.pdb
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Domain\obj\Debug\Library.Domain.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Domain\obj\Debug\Library.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Domain\obj\Debug\Library.Domain.dll
+C:\Users\Dato\Desktop\ClassWork_3\LibraryManagementSystem\Library.Domain\obj\Debug\Library.Domain.pdb
